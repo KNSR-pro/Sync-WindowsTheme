@@ -74,7 +74,7 @@ Register-ScheduledTask -TaskName 'Sync-WindowsTheme' -Action $action -Trigger $t
 
 ## Licence
 
-À définir.
+[WTFPL](LICENSE) : fais-en ce que tu veux.
 
 ---
 
